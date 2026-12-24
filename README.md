@@ -15,6 +15,12 @@
 
 <div align="center">
 
+### AI Coding Tools
+![T3 Code](./badges/t3-code.svg)
+![Claude](./badges/claude.svg)
+![Codex](./badges/codex.svg)
+![Antigravity](./badges/antigravity.svg)
+
 ### Languages
 ![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -81,11 +87,3 @@
   </a>
   
 </p>
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=Pulsar-Programmer&color=blue&style=for-the-badge)
-
-**Thanks for visiting! Feel free to explore my repositories and reach out if you'd like to collaborate.** ⭐
-
-</div>
