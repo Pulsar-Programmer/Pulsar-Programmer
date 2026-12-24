@@ -15,6 +15,12 @@
 
 <div align="center">
 
+### AI Coding Tools
+![T3 Code](./badges/t3-code.svg)
+![Claude](./badges/claude.svg)
+![Codex](./badges/codex.svg)
+![Antigravity](./badges/antigravity.svg)
+
 ### Languages
 ![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -40,12 +46,6 @@
 ![macOS](https://img.shields.io/badge/macos-%23000000.svg?style=for-the-badge&logo=apple&logoColor=white)
 ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
 ![Godot](https://img.shields.io/badge/godotengine-%23478CBF.svg?style=for-the-badge&logo=godotengine&logoColor=white)
-
-### AI Coding Tools
-![Claude](./badges/claude.svg)
-![Codex](./badges/codex.svg)
-![Antigravity](./badges/antigravity.svg)
-![T3 Code](./badges/t3-code.svg)
   
 ### Frameworks, Platforms, & Libraries
 ![Actix Web](https://img.shields.io/badge/actix--web-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
