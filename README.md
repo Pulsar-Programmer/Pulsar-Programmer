@@ -40,6 +40,12 @@
 ![macOS](https://img.shields.io/badge/macos-%23000000.svg?style=for-the-badge&logo=apple&logoColor=white)
 ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
 ![Godot](https://img.shields.io/badge/godotengine-%23478CBF.svg?style=for-the-badge&logo=godotengine&logoColor=white)
+
+### AI Coding Tools
+![Claude](./badges/claude.svg)
+![Codex](./badges/codex.svg)
+![Antigravity](./badges/antigravity.svg)
+![T3 Code](./badges/t3-code.svg)
   
 ### Frameworks, Platforms, & Libraries
 ![Actix Web](https://img.shields.io/badge/actix--web-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
@@ -81,11 +87,3 @@
   </a>
   
 </p>
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=Pulsar-Programmer&color=blue&style=for-the-badge)
-
-**Thanks for visiting! Feel free to explore my repositories and reach out if you'd like to collaborate.** ⭐
-
-</div>
